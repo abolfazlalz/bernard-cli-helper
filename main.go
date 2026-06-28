@@ -11,8 +11,9 @@ import (
 	"time"
 
 	"bufio"
-	"fleet-ollama-example/internal/ai/ollama"
-	"fleet-ollama-example/internal/policy"
+
+	"github.com/abolfazlalz/bernard-cli-helper/internal/ai/ollama"
+	"github.com/abolfazlalz/bernard-cli-helper/internal/policy"
 )
 
 func main() {
